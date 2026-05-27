@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+    <h2>Student Registration Form</h2>
+
+    <form>
+
+        <label>Full Name:</label><br>
+        <input type="text" name="fullname"><br><br>
+
+        <label>Email:</label><br>
+        <input type="email" name="email"><br><br>
+
+        <label>Password:</label><br>
+        <input type="password" name="password"><br><br>
+
+        <label>Phone Number:</label><br>
+        <input type="tel" name="phone"><br><br>
+
+        <label>Date of Birth:</label><br>
+        <input type="date" name="dob"><br><br>
+
+        <label>Select Course:</label><br>
+        <select name="course">
+            <option>HTML</option>
+            <option>CSS</option>
+            <option>JavaScript</option>
+            <option>React</option>
+        </select><br><br>
+
+        <label>Gender:</label><br>
+        <input type="radio" name="gender" value="Male"> Male
+        <input type="radio" name="gender" value="Female"> Female
+        <br><br>
+
+        <label>Address:</label><br>
+        <textarea name="address" rows="4" cols="70"></textarea><br><br>
+
+        <input type="submit" value="Register">
+
+    </form>
+
+
+    <h2>Student Data Table</h2>
+
+    <table border="1" style="margin: 10px";>
+        <thead style="background-color:darkblue;color:white;">
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Course</th>
+                <th>City</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>101</td>
+                <td>Rahul Sharma</td>
+                <td>HTML</td>
+                <td>Pune</td>
+            </tr>
+
+        <tr>
+            <td>102</td>
+            <td>Priya Patil</td>
+            <td>CSS</td>
+            <td>Mumbai</td>
+        </tr>
+
+        <tr>
+            <td>103</td>
+            <td>Aman Verma</td>
+            <td>JavaScript</td>
+            <td>Nagpur</td>
+        </tr>
+
+        <tr>
+            <td>104</td>
+            <td>Sneha Joshi</td>
+            <td>React</td>
+            <td>Nashik</td>
+        </tr>
+
+    </table>
+
+
+</body>
+</html>
